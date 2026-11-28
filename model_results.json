@@ -1,0 +1,59 @@
+{
+  "results": [
+    [
+      "Logistic regression",
+      0.8071428571428572,
+      0.8333333333333334
+    ],
+    [
+      "SVM",
+      0.8482142857142858,
+      0.8333333333333334
+    ],
+    [
+      "Decision tree",
+      0.8035714285714286,
+      0.7777777777777778
+    ],
+    [
+      "KNN",
+      0.8196428571428571,
+      0.8333333333333334
+    ]
+  ],
+  "best": [
+    "SVM",
+    0.8482142857142858,
+    0.8333333333333334
+  ],
+  "confusion_matrix": [
+    [
+      3,
+      3
+    ],
+    [
+      0,
+      12
+    ]
+  ],
+  "parameters": {
+    "Logistic regression": {
+      "m__C": 1
+    },
+    "SVM": {
+      "m__C": 1,
+      "m__gamma": 0.01,
+      "m__kernel": "sigmoid"
+    },
+    "Decision tree": {
+      "m__criterion": "gini",
+      "m__max_depth": 2,
+      "m__min_samples_split": 2
+    },
+    "KNN": {
+      "m__n_neighbors": 5,
+      "m__p": 1,
+      "m__weights": "uniform"
+    }
+  }
+}
